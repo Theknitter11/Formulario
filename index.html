@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de contratación | Transformadores</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="grid-sparks" aria-hidden="true"></div>
+      <div class="intro-copy">
+        <p class="eyebrow">Registro de aspirantes</p>
+        <h1 id="page-title">Contratación de personal para fábrica de transformadores eléctricos</h1>
+        <p class="lead">Complete la información requerida para evaluar experiencia, certificaciones, referencias y documentación personal.</p>
+      </div>
+      <div class="transformer-art" aria-label="Ilustración de transformador eléctrico industrial">
+        <img src="assets/transformer-diagram.svg" alt="" class="diagram-mark" aria-hidden="true">
+        <div class="coil coil-left"></div>
+        <div class="coil coil-right"></div>
+        <div class="tank">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="bushing b1"></div>
+        <div class="bushing b2"></div>
+        <div class="bushing b3"></div>
+        <div class="power-line line-a"></div>
+        <div class="power-line line-b"></div>
+        <div class="bolt"></div>
+      </div>
+    </section>
+
+    <form class="form-card" id="hiringForm" novalidate>
+      <div class="form-header">
+        <div>
+          <p class="section-kicker">Ficha de postulación</p>
+          <h2>Datos del candidato</h2>
+        </div>
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Planta industrial
+        </div>
+      </div>
+
+      <fieldset>
+        <legend>Información personal</legend>
+        <div class="field-grid two">
+          <label>
+            Nombres completos
+            <input type="text" name="nombres" autocomplete="name" required>
+          </label>
+          <label>
+            Cédula / documento de identidad
+            <input type="text" name="cedula" inputmode="numeric" required>
+          </label>
+          <label>
+            Fecha de nacimiento
+            <input type="date" name="nacimiento" required>
+          </label>
+          <label>
+            Teléfono
+            <input type="tel" name="telefono" autocomplete="tel" required>
+          </label>
+          <label>
+            Correo electrónico
+            <input type="email" name="correo" autocomplete="email" required>
+          </label>
+          <label>
+            Ciudad y dirección
+            <input type="text" name="direccion" autocomplete="street-address" required>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Puesto y disponibilidad</legend>
+        <div class="field-grid two">
+          <label>
+            Cargo al que aplica
+            <select name="cargo" required>
+              <option value="">Seleccione una opción</option>
+              <option>Bobinador de transformadores</option>
+              <option>Técnico eléctrico</option>
+              <option>Soldador / metalmecánica</option>
+              <option>Operador de pruebas eléctricas</option>
+              <option>Diseñador mecánico</option>
+              <option>Diseñador eléctrico</option>
+              <option>Control de calidad</option>
+              <option>Bodega y logística</option>
+              <option>Administración / soporte</option>
+            </select>
+          </label>
+          <label>
+            Años de experiencia
+            <input type="number" name="experiencia" min="0" max="50" required>
+          </label>
+          <label>
+            Disponibilidad de horario
+            <select name="horario" required>
+              <option value="">Seleccione una opción</option>
+              <option>Tiempo completo</option>
+              <option>Turnos rotativos</option>
+              <option>Medio tiempo</option>
+              <option>Fines de semana</option>
+            </select>
+          </label>
+          <label>
+            Fecha disponible de ingreso
+            <input type="date" name="ingreso" required>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Certificaciones y seguridad industrial</legend>
+        <div class="check-panel">
+          <label><input type="checkbox" name="certificaciones" value="Riesgos eléctricos"> Riesgos eléctricos</label>
+          <label><input type="checkbox" name="certificaciones" value="Trabajo en alturas"> Trabajo en alturas</label>
+          <label><input type="checkbox" name="certificaciones" value="Soldadura"> Soldadura</label>
+          <label><input type="checkbox" name="certificaciones" value="Manejo de montacargas"> Manejo de montacargas</label>
+          <label><input type="checkbox" name="certificaciones" value="Primeros auxilios"> Primeros auxilios</label>
+          <label><input type="checkbox" name="certificaciones" value="Normas ISO"> Normas ISO / calidad</label>
+        </div>
+        <div class="field-grid two file-row">
+          <label>
+            Adjuntar certificaciones
+            <input type="file" name="archivoCertificaciones" accept=".pdf,.jpg,.jpeg,.png" multiple>
+          </label>
+          <label>
+            Observaciones de formación técnica
+            <textarea name="formacion" rows="4" placeholder="Cursos, institutos, equipos manejados, normas conocidas..."></textarea>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Documentación personal</legend>
+        <div class="field-grid three">
+          <label>
+            Copia de cédula
+            <input type="file" name="copiaCedula" accept=".pdf,.jpg,.jpeg,.png" required>
+          </label>
+          <label>
+            Licencia de conducir
+            <input type="file" name="licencia" accept=".pdf,.jpg,.jpeg,.png">
+          </label>
+          <label>
+            Hoja de vida
+            <input type="file" name="cv" accept=".pdf,.doc,.docx" required>
+          </label>
+          <label>
+            Certificado de votación
+            <input type="file" name="votacion" accept=".pdf,.jpg,.jpeg,.png">
+          </label>
+          <label>
+            Antecedentes / récord policial
+            <input type="file" name="antecedentes" accept=".pdf,.jpg,.jpeg,.png">
+          </label>
+          <label>
+            Documentos adicionales
+            <input type="file" name="adicionales" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx" multiple>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Referencias laborales</legend>
+        <div class="reference-list">
+          <div class="reference-item">
+            <h3>Referencia 1</h3>
+            <div class="field-grid three">
+              <label>Empresa <input type="text" name="empresa1" required></label>
+              <label>Contacto <input type="text" name="contacto1" required></label>
+              <label>Teléfono <input type="tel" name="telefonoRef1" required></label>
+            </div>
+          </div>
+          <div class="reference-item">
+            <h3>Referencia 2</h3>
+            <div class="field-grid three">
+              <label>Empresa <input type="text" name="empresa2"></label>
+              <label>Contacto <input type="text" name="contacto2"></label>
+              <label>Teléfono <input type="tel" name="telefonoRef2"></label>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Experiencia en planta</legend>
+        <div class="field-grid two">
+          <label>
+            Equipos o procesos que ha manejado
+            <textarea name="procesos" rows="5" placeholder="Bobinado, ensamble de núcleo, pruebas de aislamiento, pintura, soldadura, mantenimiento..."></textarea>
+          </label>
+          <label>
+            Herramientas y máquinas conocidas
+            <textarea name="herramientas" rows="5" placeholder="Megóhmetro, puente de medición, grúas, montacargas, torno, equipos de soldadura..."></textarea>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="consent">
+        <label>
+          <input type="checkbox" name="consentimiento" required>
+          Declaro que la información entregada es verdadera y autorizo su revisión para el proceso de contratación.
+        </label>
+      </div>
+
+      <div class="actions">
+        <button type="reset" class="secondary">Limpiar</button>
+        <button type="submit" class="primary">Enviar postulación</button>
+      </div>
+      <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

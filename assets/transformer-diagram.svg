@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Diagrama técnico de transformador eléctrico</title>
+  <desc id="desc">Líneas de circuito, bobinas, núcleo y terminales inspirados en una fábrica de transformadores.</desc>
+  <defs>
+    <linearGradient id="steel" x1="0" x2="1">
+      <stop offset="0" stop-color="#9cb3bd"/>
+      <stop offset="0.5" stop-color="#eef6f8"/>
+      <stop offset="1" stop-color="#6f8995"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" x2="1">
+      <stop offset="0" stop-color="#7e3f18"/>
+      <stop offset="0.5" stop-color="#e08a3a"/>
+      <stop offset="1" stop-color="#9d541f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="none"/>
+  <g fill="none" stroke="#27c3e6" stroke-width="3" stroke-linecap="round" opacity="0.78">
+    <path d="M42 72h102v58h74"/>
+    <path d="M596 92H488v62h-78"/>
+    <path d="M74 328h112v-52h70"/>
+    <path d="M566 314h-96v-48h-84"/>
+    <path d="M178 46v50"/>
+    <path d="M462 44v54"/>
+    <circle cx="42" cy="72" r="9"/>
+    <circle cx="596" cy="92" r="9"/>
+    <circle cx="74" cy="328" r="9"/>
+    <circle cx="566" cy="314" r="9"/>
+  </g>
+  <g transform="translate(160 102)">
+    <rect x="74" y="40" width="212" height="176" rx="16" fill="url(#steel)" opacity="0.82"/>
+    <rect x="92" y="58" width="176" height="140" rx="10" fill="#203844" opacity="0.9"/>
+    <g stroke="url(#copper)" stroke-width="12" fill="none" stroke-linecap="round">
+      <path d="M62 70c-34 10-34 126 0 136"/>
+      <path d="M298 70c34 10 34 126 0 136"/>
+      <path d="M40 91c-22 22-22 72 0 94"/>
+      <path d="M320 91c22 22 22 72 0 94"/>
+    </g>
+    <g fill="#dce8eb" stroke="#6f8995" stroke-width="4">
+      <rect x="116" y="-6" width="24" height="72" rx="12"/>
+      <rect x="168" y="-18" width="24" height="84" rx="12"/>
+      <rect x="220" y="-6" width="24" height="72" rx="12"/>
+    </g>
+    <g stroke="#27c3e6" stroke-width="4" stroke-linecap="round">
+      <path d="M128-18v-36"/>
+      <path d="M180-30v-44"/>
+      <path d="M232-18v-36"/>
+    </g>
+    <path d="M175 78l-38 66h42l-22 55 66-84h-43l28-37z" fill="#f5c84c" opacity="0.94"/>
+  </g>
+</svg>
